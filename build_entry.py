@@ -157,8 +157,9 @@ CARDS = [
          why="65 years after the last military execution, the Army carries out its sentence."),
     dict(n=4, scene="rekodiq", fy=0.5,
          headline="Siege ends at Reko Diq copper mine",
-         body=("Overnight raid seizes about 30 workers; 8 hostages executed "
-               "(1 AU, 2 ZA, 5 PK), 7 gunmen killed, 1,251 evacuated."),
+         body=("Raid seizes ~30 workers; 8 executed "
+               "(1 Australian, 2 South African, 5 Pakistani); "
+               "7 gunmen killed, 1,251 evacuated."),
          badge="8 EXECUTED", tag="CONFIRMED", source="CNN / AP"),
     dict(n=5, scene="fujian", fy=0.5,
          headline="Tunnel fire kills 26 in Fujian",
@@ -202,8 +203,8 @@ CARDS = [
          badge="6,750 DELEGATES", tag="OFFICIAL", source="QNA"),
     dict(n=13, scene="hadjar", fy=0.5,
          headline="Hadjar takes maiden F1 pole in Abu Dhabi",
-         body=("Isack Hadjar storms to his first pole, 1:23.956, ahead of "
-               "Antonelli by 0.117s and Russell."),
+         body=("Isack Hadjar storms to his first pole in 1 minute 23.956 "
+               "seconds, ahead of Antonelli by 0.117s and Russell."),
          badge="1:23.956", tag="OFFICIAL", source="FIA"),
 ]
 
