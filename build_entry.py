@@ -204,7 +204,7 @@ CARDS = [
     dict(n=13, scene="hadjar", fy=0.5,
          headline="Hadjar takes maiden F1 pole in Abu Dhabi",
          body=("Isack Hadjar storms to his first pole in 1 minute 23.956 "
-               "seconds, ahead of Antonelli by 0.117s and Russell."),
+               "seconds, ahead of Antonelli by 0.117s, with Russell third."),
          badge="1:23.956", tag="OFFICIAL", source="FIA"),
 ]
 
