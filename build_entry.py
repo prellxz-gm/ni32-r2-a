@@ -176,11 +176,11 @@ CARDS = [
          body=("MT Desh Viraat is hit at anchor off Fujairah, 04:56 UTC; fire "
                "out, all 33 Indian crew safe."),
          badge="33 SAFE", tag="REPORTED", source="UKMTO"),
-    dict(n=8, scene="worldcup", fy=0.5,
-         headline="World Cup draw: 48 teams, 12 groups",
-         body=("The 2026 draw in Washington sets 12 groups; Mexico face South "
-               "Africa in the 11 June opener."),
-         badge="48 TEAMS", tag="OFFICIAL", source="FIFA"),
+    dict(n=8, scene="villa", fy=0.5,
+         headline="Villa fight back from 3-0 to draw 3-3",
+         body=("Palace lead 3-0 at half-time; three substitutes strike late "
+               "- Alysson, Madjo, then Mbaye in the 95th minute."),
+         badge="3-3 COMEBACK", tag="CONFIRMED", source="Reuters"),
     dict(n=9, scene="gaza", fy=0.5,
          headline="Storm floods 12 Gaza displacement camps",
          body=("A new overnight storm swamps 12 camps; Gaza authorities count "
@@ -256,7 +256,7 @@ TIMELINE = [
     ("08:00", "Gambia polls open"),
     ("10:45", "Greece tax portal offline"),
     ("13:09", "BTC $40,833 low"),
-    ("17:00", "World Cup draw"),
+    ("17:00", "Gambia polls close"),
     ("19:17", "Fort Hood execution"),
     ("21:00", "SpaceX NROL-132 launch"),
 ]
@@ -270,7 +270,7 @@ DATECHECK = [
     ("Chess Game 10", "rest day"), ("India-US trade 'final'", "unverified"),
 ]
 
-FOOTER = ("Sources: Reuters - AP - CNN - US Army - FIFA - FIA - QNA - GOV.UK - WHO - UKMTO - DGCA - "
+FOOTER = ("Sources: Reuters - AP - CNN - US Army - FIA - QNA - GOV.UK - WHO - UKMTO - DGCA - "
           "TradingView - BBC - White House. Artwork drawn for this page; no photographs. "
           "All stories dated Saturday 5 December 2026 (UTC) unless noted. Rendered 6 Dec 2026.")
 
@@ -352,10 +352,10 @@ CONTINENTS = [
      (176, -40), (174, -42), (172, -44), (170, -46)],
 ]
 
-# Pin anchors: card number -> (lon, lat). 11 = New York (markets), 8 = Washington.
+# Pin anchors: card number -> (lon, lat). 11 = New York (markets), 8 = Birmingham.
 PIN_LONLAT = {
     1: (-16.6, 13.5), 2: (30.5, 50.5), 3: (-97.8, 31.1), 4: (62.3, 28.9),
-    5: (118.0, 26.0), 6: (46.7, 24.6), 7: (56.3, 25.1), 8: (-77.0, 38.9),
+    5: (118.0, 26.0), 6: (46.7, 24.6), 7: (56.3, 25.1), 8: (-1.89, 52.48),
     9: (34.5, 31.5), 10: (77.2, 28.6), 11: (-74.0, 40.7), 12: (51.5, 25.3),
     13: (54.4, 24.5),
 }
@@ -366,7 +366,7 @@ PIN_LONLAT = {
 PIN_LABELS = {
     1: ("BANJUL", 10, -3), 2: ("KYIV", 10, -3), 3: ("TEXAS", 10, -3),
     4: ("REKO DIQ", -26, -14), 5: ("FUJIAN", 10, -3),
-    8: ("WASH. DC", -36, -13), 9: ("GAZA", -32, -3),
+    8: ("BIRMINGHAM", -36, -13), 9: ("GAZA", -32, -3),
     10: ("DELHI", 10, -3), 11: ("NEW YORK", 10, -13),
 }
 GULF_LEGEND = "GULF: 6 RIYADH - 7 FUJAIRAH - 12 DOHA - 13 ABU DHABI"
